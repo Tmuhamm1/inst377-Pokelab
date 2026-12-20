@@ -14,10 +14,6 @@ PokéLab is a web application that allows users to search for Pokémon, view the
 The application is primarily designed for desktop browsers but
 also supports smaller screen sizes.
 
-## Developer Manual
-
-[View Developer Manual](#developer-manual-documentation)
-
 ---
 
 ## Developer Manual Documentation
