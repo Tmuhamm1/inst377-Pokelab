@@ -132,10 +132,6 @@ nav a.active {
   padding: 25px;
 }
 
-.feature:hover {
-  border-color: #38bdf8;
-}
-
 .feature h3 {
   color: #38bdf8;
   font-size: 28px;
