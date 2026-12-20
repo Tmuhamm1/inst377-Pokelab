@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PokéLab - Team Builder</title>
+    <link rel="stylesheet" href="style.css" />
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/chart.js@4.4.9/dist/chart.umd.min.js"
+      defer
+    ></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11" defer></script>
+    <script src="teambuilder.js" defer></script>
+  </head>
+
+  <body>
+    <header>
+      <h1>Poké<span>Lab</span></h1>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="teambuilder.html" class="active">Team Builder</a>
+      </nav>
+    </header>
+
+    <main class="builder-page">
+      <section class="page-heading">
+        <p class="subtitle"> TEAM STRATEGY </p>
+        <h2>Draft Your Squad</h2>
+        <p>Explore and build your ultimate team.</p>
+      </section>
+
+      <div class="builder-container">
+        <section class="builder-panel">
+          <h2>Search Pokémon</h2>
+
+          <form
+            onsubmit="
+              searchPokemon();
+              return false;
+            "
+          >
+            <div class="search-container">
+              <input
+                type="text"
+                id="pokemonName"
+                placeholder="Enter Pokémon name"
+                aria-label="Pokémon name"
+                required
+              />
+              <button type="submit">Search</button>
+            </div>
+          </form>
+
+          <div id="pokemonInfo">
+            <p>Search for a Pokémon to view its information.</p>
+          </div>
+        </section>
+
+        <section class="builder-panel">
+          <h2>Base Stats</h2>
+          <canvas id="statsChart"></canvas>
+        </section>
+      </div>
+
+      <section class="builder-panel">
+        <div class="panel-heading">
+          <h2>Your Squad</h2>
+          <p id="teamCount">0 / 6 Pokémon</p>
+        </div>
+
+        <div id="teamSlots">
+          <div class="team-slot">Slot 1</div>
+          <div class="team-slot">Slot 2</div>
+          <div class="team-slot">Slot 3</div>
+          <div class="team-slot">Slot 4</div>
+          <div class="team-slot">Slot 5</div>
+          <div class="team-slot">Slot 6</div>
+        </div>
+      </section>
+
+      <section class="builder-panel">
+        <h2>Team Analysis</h2>
+
+        <p>Explore your team's weaknesses and resistances.</p>
+
+        <div id="teamAnalysis">
+          <p>Add Pokémon to your team to begin analysis.</p>
+        </div>
+
+        <canvas id="typeChart"></canvas>
+      </section>
+
+      <section class="builder-panel">
+        <h2>Save Your Team</h2>
+
+        <form
+          onsubmit="
+            saveTeam();
+            return false;
+          "
+        >
+          <div class="search-container">
+            <input
+              type="text"
+              id="teamName"
+              placeholder="Enter team name"
+              aria-label="Team name"
+              maxlength="100"
+              required
+            />
+            <button type="submit">Save Team</button>
+          </div>
+        </form>
+      </section>
+
+      <section class="builder-panel">
+        <h2>Saved Teams</h2>
+
+        <div id="savedTeams">
+          <p>Saved teams will appear here.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>PokéLab - INST377 Final Project</p>
+    </footer>
+  </body>
+</html>
