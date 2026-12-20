@@ -206,7 +206,6 @@ footer {
   }
 }
 
-/* About Page */
 .page-heading {
   text-align: center;
   margin-bottom: 40px;
@@ -254,7 +253,6 @@ footer {
 .about-panel p a {
   color: #38bdf8;
 }
-/* About Page Layout */
 .about-page {
   max-width: none;
   padding: 40px 0;
@@ -307,7 +305,6 @@ footer {
   }
 }
 
-/* Team Builder Page */
 .builder-page {
   max-width: 1500px;
   padding: 40px;
@@ -342,7 +339,6 @@ footer {
   line-height: 1.6;
 }
 
-/* Search and Input Fields */
 .search-container {
   display: flex;
   gap: 10px;
@@ -382,7 +378,6 @@ footer {
   background-color: #7dd3fc;
 }
 
-/* Pokemon Information */
 #pokemonInfo {
   text-align: center;
   margin-top: 25px;
